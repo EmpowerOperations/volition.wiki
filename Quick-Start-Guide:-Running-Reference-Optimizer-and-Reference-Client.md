@@ -2,10 +2,12 @@
 
 1. Start both Reference Optimizer and Reference Plugin
 2. Register: Click on register on Plugin, you can also specify a name you want you plugin to be called.
+    - To rename an existing plugin, input new name in the name textfield, and then click on rename
 3. Setup your problem in reference plugin, you can:
-    - Add Input parameter, change the name, lower bound and upper bound of the parameter
-    - Add Output Parameter, change the name of the parameter
-4. Click on `sync button` in reference plugin or `refresh button` in reference optimizer to update plugin setting on Optimizer side.
+    - Click on `Add` above input table to add a input parameter, you can change the name, lower bound and upper bound of the parameter from the table.
+    - Click on `Add` above output table to add a output Parameter, change the name of the parameter from the table
+    - To remove, selected a parameter from the table and click on `Remove`
+4. Click on `sync` in reference plugin or `refresh` in reference optimizer to update plugin setting on Optimizer side.
 5. Add an associated setup by clicking on `add setup` for the plugin, click on refresh will also update the associated setup to the plugin. 
     - you can remove the setup by clicking on `remove setup` under the plugin or click `remove` when a setup is selected 
 6. Modify the optimizer specific setting in the Simulation Setup. This allows you:
