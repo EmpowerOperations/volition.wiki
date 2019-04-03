@@ -2,7 +2,7 @@
 
 1. Start both Reference Optimizer and Reference Plugin
 2. Register: Click on register on Plugin, you can also specify a name you want you plugin to be called.
-3. Setp your problem in reference plugin, you can:
+3. Setup your problem in reference plugin, you can:
     - Add Input parameter, change the name, lower bound and upper bound of the parameter
     - Add Output Parameter, change the name of the parameter
 4. Click on `sync button` in reference plugin or `refresh button` in reference optimizer to update plugin setting on Optimizer side.
