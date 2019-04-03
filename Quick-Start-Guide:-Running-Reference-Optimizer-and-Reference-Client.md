@@ -9,8 +9,8 @@
 5. Add an associated setup by click on `add setup` for the plugin, click on refresh will also update the associated setup to the plugin. 
 6. Modify the optimizer specific setting in the Simulation Setup. This allows you:
     - Have custom bound on input variable that optimizer will explore. To do so, `double click` on the bound, input new 
-bound and press `enter key`, to discard change, press `Esc` or click away.
-    - Add timeout to an evaluation
+bound and press `Enter`. To discard change, press `Esc` or click away.
+    - Have timeout to evaluation
 7. Click on `Start` Button to start
 8. Click on `Stop` to stop
 9. Click on unregister from Reference Plugin to remove the node in Optimizer
