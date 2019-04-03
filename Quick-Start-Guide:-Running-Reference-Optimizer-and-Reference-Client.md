@@ -6,7 +6,8 @@
     - Add Input parameter, change the name, lower bound and upper bound of the parameter
     - Add Output Parameter, change the name of the parameter
 4. Click on `sync button` in reference plugin or `refresh button` in reference optimizer to update plugin setting on Optimizer side.
-5. Add an associated setup by click on `add setup` for the plugin, click on refresh will also update the associated setup to the plugin. 
+5. Add an associated setup by clicking on `add setup` for the plugin, click on refresh will also update the associated setup to the plugin. 
+    - you can remove the setup by clicking on `remove setup` under the plugin or click `remove` when a setup is selected 
 6. Modify the optimizer specific setting in the Simulation Setup. This allows you:
     - Have custom bound on input variable that optimizer will explore. To do so, `double click` on the bound, input new 
 bound and press `Enter`. To discard change, press `Esc` or click away.
@@ -18,6 +19,6 @@ bound and press `Enter`. To discard change, press `Esc` or click away.
     - Such iteration will be repeated until `Stop Optimization` is clicked on either side.
 8. Click on `Stop` to stop
 9. Click on unregister from Reference Plugin to remove the node in Optimizer
-    - You can also achieved this by click on delete on reference optimizer
+    - You can also achieved this by clicking on delete on reference optimizer
 
 
