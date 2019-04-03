@@ -10,10 +10,10 @@
 4. Click on `sync` in reference plugin or `refresh` in reference optimizer to update plugin setting on Optimizer side.
 5. Add an associated setup by clicking on `add setup` for the plugin, click on refresh will also update the associated setup to the plugin. 
     - you can remove the setup by clicking on `remove setup` under the plugin or click `remove` when a setup is selected 
-6. Modify the optimizer specific setting in the Simulation Setup. This allows you:
-    - Have custom bound on input variable that optimizer will explore. To do so, `double click` on the bound, input new 
+6. Modify the optimizer specific setting in the Simulation Setup. This allows you to have:
+    - Custom bound on input variable that optimizer will explore. To do so, `double click` on the bound, input new 
 bound and press `Enter`. To discard change, press `Esc` or click away.
-    - Have timeout to evaluation
+    - Timeout to limiting the running time of an evaluation
 7. Click on `Start` Button to start
     - Optimizer should start sending input to Plugin to evaluate
     - Once plugin done evaluation, it will return result back to Optimizer and Iteration finished
