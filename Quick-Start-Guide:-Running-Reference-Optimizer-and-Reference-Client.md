@@ -12,6 +12,10 @@
 bound and press `Enter`. To discard change, press `Esc` or click away.
     - Have timeout to evaluation
 7. Click on `Start` Button to start
+    - Optimizer should start sending input to Plugin to evaluate
+    - Once plugin done evaluation, it will return result back to Optimizer and Iteration finished
+    - Evaluation result will be added to Results
+    - Such iteration will be repeated until `Stop Optimization` is clicked on either side.
 8. Click on `Stop` to stop
 9. Click on unregister from Reference Plugin to remove the node in Optimizer
     - You can also achieved this by click on delete on reference optimizer
